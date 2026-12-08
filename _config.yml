@@ -1,0 +1,113 @@
+# The Site Configuration
+
+theme: jekyll-theme-chirpy
+
+lang: en
+
+timezone: Asia/Kolkata
+
+title: Vignesh's Tech Notes
+
+tagline: Backend Engineering · Laravel · Linux & Cloud
+
+description: >-
+  Technical notes on PHP, Laravel, Filament, relational databases, Linux administration, Docker, and cloud infrastructure by Vignesh M.
+
+url: "https://mvignes2003.github.io"
+
+baseurl: "/blog"
+
+portfolio:
+  label: Back to my portfolio
+  url: https://github.com/mvignes2003
+
+github:
+  username: mvignes2003
+
+social:
+  name: Vignesh M
+  email: mvignes2003@gmail.com
+  links:
+    - https://github.com/mvignes2003
+
+avatar: https://github.com/mvignes2003.png
+
+social_preview_image: https://github.com/mvignes2003.png
+
+toc: true
+
+pwa:
+  enabled: false
+  cache:
+    enabled: true
+    deny_paths: []
+
+paginate: 10
+
+kramdown:
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - rollup.config.js
+  - "package*.json"
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
