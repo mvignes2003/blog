@@ -6,12 +6,12 @@ lang: en
 
 timezone: Asia/Kolkata
 
-title: Vignesh's Tech Notes
+title: Vignesh's MindSpace
 
-tagline: Backend Engineering · Laravel · Linux & Cloud
+tagline: Learn. Build. Document. Repeat.
 
 description: >-
-  Technical notes on PHP, Laravel, Filament, relational databases, Linux administration, Docker, and cloud infrastructure by Vignesh M.
+  Personal engineering notes on software development, systems, Linux, Docker, and cloud learning by Vignesh M.
 
 url: "https://mvignes2003.github.io"
 

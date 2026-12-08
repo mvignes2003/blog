@@ -1,4 +1,4 @@
-# Vignesh's Tech Notes
+# Vignesh's MindSpace
 
 Personal technical blog built with **Jekyll** and **[jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)**, automatically deployed to GitHub Pages via GitHub Actions.
 
