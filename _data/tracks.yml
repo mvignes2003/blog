@@ -1,0 +1,1069 @@
+- id: "01"
+  slug: devops
+  title: DevOps
+  icon: "fas fa-infinity"
+  summary: Complete 16-stage DevOps roadmap from fundamentals and Linux to Cloud, Kubernetes, SRE, and DevSecOps.
+  subtopics:
+    - slug: devops-fundamentals
+      title: 1. DevOps Fundamentals
+      icon: "fas fa-compass"
+      summary: SDLC, Agile, DevOps culture, CI/CD concepts, lifecycle, and DORA metrics.
+      modules:
+        - name: "Module 01 · Core Concepts"
+          items:
+            - title: What is DevOps & Why It Matters
+              slug: what-is-devops
+            - title: Traditional IT vs DevOps
+              slug: traditional-it-vs-devops
+            - title: Development vs Operations
+              slug: development-vs-operations
+            - title: DevOps Engineer Roles & Responsibilities
+              slug: devops-engineer-roles
+            - title: DevOps vs Cloud Engineer vs System Administrator
+              slug: devops-vs-cloud-vs-sysadmin
+        - name: "Module 02 · SDLC & Methodologies"
+          items:
+            - title: Software Development Life Cycle (SDLC)
+              slug: software-development-life-cycle
+            - title: Waterfall Model
+              slug: waterfall-model
+            - title: Agile Methodology & Scrum
+              slug: agile-methodology-and-scrum
+            - title: Agile vs DevOps
+              slug: agile-vs-devops
+        - name: "Module 03 · DevOps Culture & Lifecycle"
+          items:
+            - title: DevOps Principles & Culture
+              slug: devops-principles-and-culture
+            - title: DevOps Lifecycle & Feedback Loops
+              slug: devops-lifecycle-and-feedback-loops
+            - title: DevOps Toolchain Overview
+              slug: devops-toolchain-overview
+            - title: CI, Continuous Delivery & Continuous Deployment
+              slug: ci-cd-continuous-delivery-deployment
+            - title: DORA Metrics Basics
+              slug: dora-metrics-basics
+
+    - slug: linux
+      title: 2. Linux Administration
+      icon: "fab fa-linux"
+      summary: Linux fundamentals, commands, permissions, services, storage, networking, security, and Bash automation.
+      modules:
+        - name: "Module 01 · Linux Fundamentals"
+          items:
+            - title: Introduction to Linux
+              slug: introduction-to-linux
+            - title: "Linux Distributions: Ubuntu, Debian & RHEL"
+              slug: linux-distributions
+            - title: "Linux Architecture: Kernel & User Space"
+              slug: linux-architecture
+            - title: Understanding Linux Terminal & Shell
+              slug: linux-terminal-and-shell
+            - title: Linux Boot Process
+              slug: linux-boot-process
+        - name: "Module 02 · Essential Linux Commands"
+          items:
+            - title: Navigation & Directory Commands
+              slug: linux-navigation-commands
+            - title: File and Directory Management
+              slug: linux-file-directory-management
+            - title: Viewing and Searching Files
+              slug: viewing-and-searching-files
+            - title: Text Processing with grep, sed & awk
+              slug: grep-sed-awk
+            - title: Archives, Compression & File Transfer
+              slug: linux-archives-and-compression
+            - title: Pipes, Redirection & Command Chaining
+              slug: linux-pipes-and-redirection
+        - name: "Module 03 · Filesystem & Storage"
+          items:
+            - title: Linux Filesystem Hierarchy
+              slug: linux-filesystem-hierarchy
+            - title: Absolute and Relative Paths
+              slug: absolute-and-relative-paths
+            - title: Hard Links and Symbolic Links
+              slug: hard-links-and-symbolic-links
+            - title: Disk Partitions and Filesystems
+              slug: disk-partitions-and-filesystems
+            - title: Mounting, fstab & Unmounting
+              slug: mounting-fstab-and-unmounting
+            - title: LVM Fundamentals
+              slug: lvm-fundamentals
+        - name: "Module 04 · Users & Permissions"
+          items:
+            - title: Linux Users and Groups
+              slug: linux-users-and-groups
+            - title: User and Group Management Commands
+              slug: user-group-management-commands
+            - title: chmod, chown & chgrp
+              slug: chmod-chown-chgrp
+            - title: SUID, SGID & Sticky Bit
+              slug: suid-sgid-sticky-bit
+            - title: Root, sudo & sudoers
+              slug: root-sudo-and-sudoers
+        - name: "Module 05 · Packages, Processes & Services"
+          items:
+            - title: APT and dpkg Package Management
+              slug: apt-and-dpkg
+            - title: Linux Process Management
+              slug: linux-process-management
+            - title: Signals, Jobs & Background Processes
+              slug: signals-and-jobs
+            - title: systemd and systemctl
+              slug: systemd-and-systemctl
+            - title: Managing Services at Boot
+              slug: managing-services-at-boot
+        - name: "Module 06 · Server Monitoring & Logs"
+          items:
+            - title: CPU, RAM & Disk Monitoring
+              slug: cpu-ram-disk-monitoring
+            - title: top, htop, free, vmstat & iostat
+              slug: linux-resource-monitoring-tools
+            - title: Linux Logs and journalctl
+              slug: linux-logs-and-journalctl
+            - title: Logrotate and Log Management
+              slug: logrotate-and-log-management
+        - name: "Module 07 · Linux Networking & Security"
+          items:
+            - title: Network Interfaces and IP Configuration
+              slug: linux-network-interfaces-and-ip
+            - title: Static IP and DHCP Configuration
+              slug: static-ip-and-dhcp
+            - title: SSH Server and Client Setup
+              slug: ssh-server-and-client
+            - title: SSH Keys and Secure Remote Access
+              slug: ssh-keys-and-secure-access
+            - title: UFW Firewall Configuration
+              slug: ufw-firewall
+            - title: iptables and nftables Fundamentals
+              slug: iptables-and-nftables
+            - title: Linux Server Hardening
+              slug: linux-server-hardening
+        - name: "Module 08 · Bash Automation"
+          items:
+            - title: Bash Scripting Essentials
+              slug: bash-scripting-essentials
+            - title: Variables, Conditions, Loops & Functions
+              slug: bash-variables-conditions-loops-functions
+            - title: Arguments, Exit Codes & Error Handling
+              slug: bash-arguments-exit-codes-errors
+            - title: Cron Jobs and Scheduled Tasks
+              slug: cron-jobs
+            - title: Backup and Log Monitoring Automation
+              slug: linux-backup-and-log-automation
+
+    - slug: networking
+      title: 3. Computer Networking
+      icon: "fas fa-network-wired"
+      summary: Networking fundamentals, IP addressing, protocols, routing, DNS, firewalls, and troubleshooting.
+      modules:
+        - name: "Module 01 · Networking Fundamentals"
+          items:
+            - title: What is Computer Networking?
+              slug: what-is-computer-networking
+            - title: LAN, WAN & MAN
+              slug: lan-wan-man
+            - title: Network Topologies
+              slug: network-topologies
+            - title: Client-Server & Peer-to-Peer Architecture
+              slug: client-server-and-peer-to-peer
+            - title: Routers, Switches, Modems & Access Points
+              slug: networking-devices
+        - name: "Module 02 · IP Addressing & Subnetting"
+          items:
+            - title: IPv4 and IPv6
+              slug: ipv4-and-ipv6
+            - title: Public vs Private IP Addresses
+              slug: public-vs-private-ip
+            - title: Static vs Dynamic IP
+              slug: static-vs-dynamic-ip
+            - title: Subnet Masks and CIDR
+              slug: subnet-masks-and-cidr
+            - title: Subnetting Practice
+              slug: subnetting-practice
+            - title: Network, Broadcast & Gateway Addresses
+              slug: network-broadcast-gateway
+        - name: "Module 03 · Networking Models & Protocols"
+          items:
+            - title: OSI Seven-Layer Model
+              slug: osi-seven-layer-model
+            - title: TCP/IP Model
+              slug: tcp-ip-model
+            - title: TCP vs UDP
+              slug: tcp-vs-udp
+            - title: MAC Address, ARP & ICMP
+              slug: mac-arp-icmp
+            - title: HTTP, HTTPS & TLS
+              slug: http-https-tls
+            - title: SSH, FTP, SFTP, SMTP & DHCP
+              slug: common-network-protocols
+        - name: "Module 04 · DNS & Web Networking"
+          items:
+            - title: DNS Fundamentals and Resolution
+              slug: dns-fundamentals-and-resolution
+            - title: A, AAAA, CNAME, MX, TXT & NS Records
+              slug: dns-record-types
+            - title: Reverse DNS
+              slug: reverse-dns
+            - title: Ports and Common Services
+              slug: ports-and-common-services
+        - name: "Module 05 · Routing & Network Security"
+          items:
+            - title: Routing Fundamentals
+              slug: routing-fundamentals
+            - title: Static and Dynamic Routing Basics
+              slug: static-and-dynamic-routing
+            - title: NAT and Port Forwarding
+              slug: nat-and-port-forwarding
+            - title: VLAN Fundamentals
+              slug: vlan-fundamentals
+            - title: Firewalls, ACLs & Network Security
+              slug: firewalls-acls-network-security
+            - title: Load Balancing Fundamentals
+              slug: load-balancing-fundamentals
+        - name: "Module 06 · Network Troubleshooting"
+          items:
+            - title: ping, traceroute, ip, ss & nslookup
+              slug: network-troubleshooting-commands
+            - title: curl, wget, dig & tcpdump
+              slug: network-diagnostic-tools
+            - title: Troubleshooting DNS, Ports & Connectivity
+              slug: dns-port-connectivity-troubleshooting
+
+    - slug: git-github
+      title: 4. Git & GitHub
+      icon: "fab fa-git-alt"
+      summary: Version control, branching, collaboration, GitHub workflows, and repository management.
+      modules:
+        - name: "Module 01 · Git Fundamentals"
+          items:
+            - title: Version Control Systems & Git Introduction
+              slug: version-control-and-git
+            - title: Git Installation and Configuration
+              slug: git-installation-and-configuration
+            - title: "Git Architecture: Working Tree, Index & Repository"
+              slug: git-architecture
+            - title: Core Git Commands & Staging
+              slug: core-git-commands
+            - title: Commits, Logs, Diff & History
+              slug: git-commits-logs-diff
+        - name: "Module 02 · Branching & Advanced Git"
+          items:
+            - title: Branching and Merging Strategies
+              slug: git-branching-and-merging
+            - title: Resolving Merge Conflicts
+              slug: resolving-merge-conflicts
+            - title: Git Rebase and Cherry-pick
+              slug: git-rebase-and-cherry-pick
+            - title: Git Reset, Revert & Stash
+              slug: git-reset-revert-stash
+            - title: Git Tags and Releases
+              slug: git-tags-and-releases
+        - name: "Module 03 · GitHub Collaboration"
+          items:
+            - title: GitHub Repositories and Remote Management
+              slug: github-repositories-and-remotes
+            - title: Forks, Upstream & Pull Requests
+              slug: forks-upstream-and-pull-requests
+            - title: Code Reviews and Issues
+              slug: code-reviews-and-issues
+            - title: GitHub Projects and README Files
+              slug: github-projects-and-readme
+            - title: "Git Workflows: Git Flow & Trunk-Based Development"
+              slug: git-workflow-strategies
+
+    - slug: bash-python-scripting
+      title: 5. Bash & Python Scripting
+      icon: "fas fa-terminal"
+      summary: Shell scripting, Python fundamentals, APIs, and practical infrastructure automation.
+      modules:
+        - name: "Module 01 · Advanced Bash"
+          items:
+            - title: Bash Script Structure and Execution
+              slug: bash-script-structure
+            - title: Variables, Arrays, Conditions & Loops
+              slug: bash-variables-arrays-conditions-loops
+            - title: Functions and Command-Line Arguments
+              slug: bash-functions-and-arguments
+            - title: File Handling, Pipes & Redirection
+              slug: bash-file-handling-and-redirection
+            - title: Exit Codes, Error Handling & Debugging
+              slug: bash-error-handling-and-debugging
+            - title: Cron-Based Automation and Logging
+              slug: bash-cron-and-logging
+        - name: "Module 02 · Python Fundamentals"
+          items:
+            - title: Python Installation and Syntax
+              slug: python-installation-and-syntax
+            - title: Variables, Data Types & Operators
+              slug: python-data-types-and-operators
+            - title: Strings and Collections
+              slug: python-strings-and-collections
+            - title: Conditions, Loops & Functions
+              slug: python-conditions-loops-functions
+            - title: Modules, Packages & Virtual Environments
+              slug: python-modules-packages-venv
+            - title: Exceptions and File Handling
+              slug: python-exceptions-and-files
+            - title: JSON and YAML Handling
+              slug: python-json-and-yaml
+        - name: "Module 03 · Python for DevOps"
+          items:
+            - title: OS, Subprocess & Shutil Modules
+              slug: python-os-subprocess-shutil
+            - title: Working with REST APIs and Requests
+              slug: python-rest-api-automation
+            - title: File, Directory & Log Automation
+              slug: python-file-and-log-automation
+            - title: Server Health Check Scripts
+              slug: python-server-health-checks
+            - title: AWS Automation with Boto3 Basics
+              slug: python-boto3-basics
+
+    - slug: web-servers
+      title: 6. Web Servers & Application Deployment
+      icon: "fas fa-server"
+      summary: Nginx, Apache, reverse proxies, TLS, load balancing, and production application deployment.
+      modules:
+        - name: "Module 01 · Web Server Fundamentals"
+          items:
+            - title: What is a Web Server?
+              slug: what-is-a-web-server
+            - title: Web Server vs Application Server
+              slug: web-server-vs-application-server
+            - title: Nginx and Apache Overview
+              slug: nginx-and-apache-overview
+            - title: Installing and Configuring Nginx
+              slug: nginx-installation-and-configuration
+            - title: Installing and Configuring Apache
+              slug: apache-installation-and-configuration
+            - title: Virtual Hosts, Document Roots & Logs
+              slug: virtual-hosts-document-roots-logs
+        - name: "Module 02 · Reverse Proxy & Routing"
+          items:
+            - title: Forward Proxy vs Reverse Proxy
+              slug: forward-vs-reverse-proxy
+            - title: Nginx Reverse Proxy Setup
+              slug: nginx-reverse-proxy
+            - title: Apache Reverse Proxy
+              slug: apache-reverse-proxy
+            - title: Traefik Fundamentals and Routing
+              slug: traefik-fundamentals-and-routing
+            - title: Domain-Based Routing and Multiple Applications
+              slug: domain-based-routing
+            - title: WebSocket Proxying
+              slug: websocket-proxying
+        - name: "Module 03 · SSL & HTTPS"
+          items:
+            - title: SSL/TLS Fundamentals
+              slug: ssl-tls-fundamentals
+            - title: HTTPS and Certificate Authorities
+              slug: https-and-certificate-authorities
+            - title: Let's Encrypt and Certbot
+              slug: lets-encrypt-and-certbot
+            - title: Automatic Certificate Renewal
+              slug: automatic-certificate-renewal
+            - title: HTTPS Redirection and TLS Troubleshooting
+              slug: https-redirection-and-tls-troubleshooting
+        - name: "Module 04 · Production Deployment"
+          items:
+            - title: Preparing a Linux Server for Deployment
+              slug: preparing-linux-server-for-deployment
+            - title: Runtime, Database & Environment Configuration
+              slug: runtime-database-environment-configuration
+            - title: Domain, DNS, Reverse Proxy & SSL Setup
+              slug: domain-dns-proxy-ssl-setup
+            - title: Production Logs and Troubleshooting
+              slug: production-logs-and-troubleshooting
+        - name: "Module 05 · Advanced Web Server Concepts"
+          items:
+            - title: Load Balancing Algorithms
+              slug: load-balancing-algorithms
+            - title: Upstream Servers and Health Checks
+              slug: upstream-servers-and-health-checks
+            - title: Rate Limiting and Caching
+              slug: rate-limiting-and-caching
+            - title: Gzip Compression and Performance
+              slug: gzip-and-web-performance
+
+    - slug: docker
+      title: 7. Docker & Containerization
+      icon: "fab fa-docker"
+      summary: Images, containers, Dockerfiles, networking, storage, Compose, registries, and container security.
+      modules:
+        - name: "Module 01 · Container Fundamentals"
+          items:
+            - title: Virtual Machines vs Containers
+              slug: virtual-machines-vs-containers
+            - title: What is Docker and Why Use It?
+              slug: what-is-docker
+            - title: Docker Architecture and Components
+              slug: docker-architecture
+            - title: Docker Engine, Client & Daemon
+              slug: docker-engine-client-daemon
+            - title: Docker Hub and Registries
+              slug: docker-hub-and-registries
+        - name: "Module 02 · Images & Dockerfiles"
+          items:
+            - title: Docker Images, Layers & Tags
+              slug: docker-images-layers-and-tags
+            - title: Writing Dockerfiles
+              slug: writing-dockerfiles
+            - title: Dockerfile Instructions
+              slug: dockerfile-instructions
+            - title: Build Arguments and Environment Variables
+              slug: docker-build-args-and-env
+            - title: Multi-Stage Dockerfiles
+              slug: multi-stage-dockerfiles
+            - title: Image Optimization and Best Practices
+              slug: docker-image-optimization
+        - name: "Module 03 · Container Management"
+          items:
+            - title: Creating, Starting & Stopping Containers
+              slug: docker-container-lifecycle
+            - title: Container Logs, Exec & Inspect
+              slug: docker-logs-exec-inspect
+            - title: Container Resource Limits
+              slug: docker-resource-limits
+            - title: Health Checks and Restart Policies
+              slug: docker-healthchecks-and-restart-policies
+        - name: "Module 04 · Networking & Storage"
+          items:
+            - title: Docker Bridge, Host & None Networks
+              slug: docker-network-types
+            - title: Custom Networks and Container Communication
+              slug: docker-custom-networks
+            - title: Port Mapping and DNS
+              slug: docker-port-mapping-and-dns
+            - title: Docker Volumes and Bind Mounts
+              slug: docker-volumes-and-bind-mounts
+            - title: Persistent Storage and Backup
+              slug: docker-persistent-storage-and-backup
+        - name: "Module 05 · Docker Compose"
+          items:
+            - title: Docker Compose Fundamentals
+              slug: docker-compose-fundamentals
+            - title: "Compose YAML: Services, Networks & Volumes"
+              slug: compose-yaml-services-networks-volumes
+            - title: Environment Files and Secrets
+              slug: compose-env-and-secrets
+            - title: Multi-Container Applications
+              slug: multi-container-applications
+            - title: Compose Health Checks and Dependencies
+              slug: compose-healthchecks-and-dependencies
+        - name: "Module 06 · Registry, Security & Troubleshooting"
+          items:
+            - title: Push and Pull Images from Registries
+              slug: docker-push-and-pull
+            - title: Private Registries and Amazon ECR
+              slug: private-registries-and-ecr
+            - title: Non-Root Containers and Least Privilege
+              slug: non-root-containers
+            - title: Image Vulnerability Scanning
+              slug: docker-image-vulnerability-scanning
+            - title: Docker Troubleshooting and Cleanup
+              slug: docker-troubleshooting-and-cleanup
+
+    - slug: ci-cd
+      title: 8. CI/CD
+      icon: "fas fa-code-branch"
+      summary: Automated build, test, security, artifact, and deployment pipelines using GitHub Actions and Jenkins.
+      modules:
+        - name: "Module 01 · CI/CD Foundations"
+          items:
+            - title: CI/CD Concepts and Pipeline Stages
+              slug: ci-cd-concepts-and-stages
+            - title: Build, Test & Deployment Automation
+              slug: build-test-deployment-automation
+            - title: Pipeline Triggers and Webhooks
+              slug: pipeline-triggers-and-webhooks
+            - title: Testing Strategies in CI
+              slug: testing-strategies-in-ci
+        - name: "Module 02 · GitHub Actions"
+          items:
+            - title: GitHub Actions Architecture
+              slug: github-actions-architecture
+            - title: Workflows, Events, Jobs & Steps
+              slug: github-actions-workflows-jobs-steps
+            - title: Runners, Actions & Marketplace
+              slug: github-actions-runners-and-actions
+            - title: Secrets and Environment Variables
+              slug: github-actions-secrets-and-env
+            - title: Artifacts, Caching & Matrix Builds
+              slug: github-actions-artifacts-cache-matrix
+            - title: Reusable Workflows
+              slug: github-actions-reusable-workflows
+        - name: "Module 03 · Docker CI/CD"
+          items:
+            - title: Automated Docker Image Builds
+              slug: automated-docker-image-builds
+            - title: Image Tagging and Registry Push
+              slug: image-tagging-and-registry-push
+            - title: Automated Server Deployment
+              slug: automated-server-deployment
+            - title: Deployment Rollbacks
+              slug: deployment-rollbacks
+        - name: "Module 04 · Jenkins"
+          items:
+            - title: Jenkins Architecture and Installation
+              slug: jenkins-architecture-and-installation
+            - title: Jenkins Jobs and Builds
+              slug: jenkins-jobs-and-builds
+            - title: Jenkins Agents and Credentials
+              slug: jenkins-agents-and-credentials
+            - title: Declarative and Scripted Pipelines
+              slug: jenkins-declarative-and-scripted-pipelines
+            - title: Jenkinsfile, Plugins & Webhooks
+              slug: jenkinsfile-plugins-and-webhooks
+        - name: "Module 05 · Advanced CI/CD"
+          items:
+            - title: Code Quality with SonarQube
+              slug: sonarqube-code-quality
+            - title: Artifact Repositories with Nexus
+              slug: nexus-artifact-repository
+            - title: Blue-Green, Canary & Rolling Deployments
+              slug: deployment-strategies
+            - title: Pipeline Security and Notifications
+              slug: pipeline-security-and-notifications
+            - title: Pipeline Monitoring and Failure Handling
+              slug: pipeline-monitoring-and-failure-handling
+
+    - slug: aws-cloud
+      title: 9. AWS Cloud Computing
+      icon: "fab fa-aws"
+      summary: AWS fundamentals, IAM, EC2, VPC, storage, databases, scaling, monitoring, security, and cost management.
+      modules:
+        - name: "Module 01 · Cloud Fundamentals"
+          items:
+            - title: Cloud Computing Concepts
+              slug: cloud-computing-concepts
+            - title: IaaS, PaaS & SaaS
+              slug: iaas-paas-saas
+            - title: Public, Private & Hybrid Cloud
+              slug: public-private-hybrid-cloud
+            - title: AWS Global Infrastructure
+              slug: aws-global-infrastructure
+            - title: AWS Shared Responsibility Model
+              slug: aws-shared-responsibility
+        - name: "Module 02 · IAM & Security"
+          items:
+            - title: AWS IAM Users, Groups & Roles
+              slug: aws-iam-users-groups-roles
+            - title: IAM Policies and Permissions
+              slug: aws-iam-policies
+            - title: Least Privilege and MFA
+              slug: aws-least-privilege-and-mfa
+            - title: IAM Best Practices
+              slug: aws-iam-best-practices
+        - name: "Module 03 · Compute"
+          items:
+            - title: Amazon EC2 Fundamentals
+              slug: amazon-ec2-fundamentals
+            - title: Instance Types, AMIs & Key Pairs
+              slug: ec2-instance-types-amis-keypairs
+            - title: Security Groups and EBS
+              slug: ec2-security-groups-and-ebs
+            - title: SSH, User Data & Instance Connect
+              slug: ec2-ssh-user-data
+            - title: EC2 Monitoring and Recovery
+              slug: ec2-monitoring-and-recovery
+        - name: "Module 04 · VPC & Networking"
+          items:
+            - title: VPC Architecture
+              slug: aws-vpc-architecture
+            - title: Public and Private Subnets
+              slug: aws-public-private-subnets
+            - title: Route Tables and Internet Gateway
+              slug: aws-route-tables-and-igw
+            - title: NAT Gateway and Elastic IP
+              slug: aws-nat-gateway-and-elastic-ip
+            - title: Network ACLs and Security Groups
+              slug: aws-nacl-and-security-groups
+            - title: VPC Peering and Endpoints
+              slug: aws-vpc-peering-and-endpoints
+        - name: "Module 05 · Storage"
+          items:
+            - title: Amazon S3 Buckets and Objects
+              slug: amazon-s3-buckets-and-objects
+            - title: S3 Policies, Versioning & Lifecycle
+              slug: s3-policies-versioning-lifecycle
+            - title: S3 Storage Classes and Static Hosting
+              slug: s3-storage-classes-and-static-hosting
+            - title: EBS, EFS & Backup Fundamentals
+              slug: aws-ebs-efs-and-backups
+        - name: "Module 06 · Databases"
+          items:
+            - title: Amazon RDS Fundamentals
+              slug: amazon-rds-fundamentals
+            - title: MySQL and PostgreSQL on RDS
+              slug: rds-mysql-and-postgresql
+            - title: RDS Backups, Multi-AZ & Read Replicas
+              slug: rds-backups-multi-az-read-replicas
+            - title: DynamoDB Fundamentals
+              slug: dynamodb-fundamentals
+        - name: "Module 07 · Load Balancing & Scaling"
+          items:
+            - title: Elastic Load Balancing
+              slug: elastic-load-balancing
+            - title: Application and Network Load Balancers
+              slug: alb-and-nlb
+            - title: Target Groups and Health Checks
+              slug: target-groups-and-health-checks
+            - title: Auto Scaling Groups and Launch Templates
+              slug: auto-scaling-groups
+            - title: High Availability Architecture
+              slug: aws-high-availability
+        - name: "Module 08 · Additional AWS Services"
+          items:
+            - title: Route 53 and DNS Management
+              slug: route-53-and-dns
+            - title: CloudFront and CDN
+              slug: cloudfront-and-cdn
+            - title: Elastic Container Registry (ECR)
+              slug: amazon-ecr
+            - title: ECS and EKS Overview
+              slug: ecs-and-eks-overview
+            - title: Lambda, SQS & SNS Fundamentals
+              slug: lambda-sqs-sns
+            - title: Systems Manager and Secrets Manager
+              slug: systems-manager-and-secrets-manager
+            - title: AWS Certificate Manager
+              slug: aws-certificate-manager
+        - name: "Module 09 · Monitoring, Security & Cost"
+          items:
+            - title: CloudWatch Metrics, Logs & Alarms
+              slug: cloudwatch-metrics-logs-alarms
+            - title: CloudTrail and AWS Config
+              slug: cloudtrail-and-config
+            - title: AWS Security Best Practices
+              slug: aws-security-best-practices
+            - title: Cost Explorer, Budgets & Cost Optimization
+              slug: aws-cost-explorer-and-budgets
+
+    - slug: terraform-iac
+      title: 10. Terraform & Infrastructure as Code
+      icon: "fas fa-cubes"
+      summary: Provision, reuse, secure, and manage infrastructure using Terraform and remote state.
+      modules:
+        - name: "Module 01 · IaC Fundamentals"
+          items:
+            - title: Infrastructure as Code Explained
+              slug: infrastructure-as-code
+            - title: Declarative vs Imperative Infrastructure
+              slug: declarative-vs-imperative-iac
+            - title: Terraform Architecture and Installation
+              slug: terraform-architecture-and-installation
+            - title: HCL Fundamentals
+              slug: terraform-hcl-fundamentals
+        - name: "Module 02 · Terraform Core"
+          items:
+            - title: Providers, Resources & Data Sources
+              slug: terraform-providers-resources-data
+            - title: Variables, Outputs & Locals
+              slug: terraform-variables-outputs-locals
+            - title: Terraform Workflow and CLI Commands
+              slug: terraform-workflow-and-cli
+            - title: Dependencies and Resource Graph
+              slug: terraform-dependencies
+            - title: count, for_each & Conditional Expressions
+              slug: terraform-count-foreach-conditionals
+        - name: "Module 03 · Reusable Infrastructure"
+          items:
+            - title: Terraform Modules
+              slug: terraform-modules
+            - title: Module Inputs, Outputs & Composition
+              slug: terraform-module-composition
+            - title: Dynamic Blocks and Functions
+              slug: terraform-dynamic-blocks-and-functions
+            - title: Lifecycle Rules and Provisioners
+              slug: terraform-lifecycle-and-provisioners
+            - title: Workspaces and Environments
+              slug: terraform-workspaces
+        - name: "Module 04 · State & Collaboration"
+          items:
+            - title: Terraform State Fundamentals
+              slug: terraform-state-fundamentals
+            - title: Remote State and S3 Backend
+              slug: terraform-remote-state-s3
+            - title: State Locking and Collaboration
+              slug: terraform-state-locking
+            - title: Importing Existing Infrastructure
+              slug: terraform-import
+            - title: State Backup and Sensitive Data
+              slug: terraform-state-security
+        - name: "Module 05 · Terraform with AWS"
+          items:
+            - title: Provisioning VPCs and Subnets
+              slug: terraform-aws-vpc
+            - title: Provisioning EC2 and Security Groups
+              slug: terraform-aws-ec2
+            - title: Provisioning S3 and IAM
+              slug: terraform-aws-s3-and-iam
+            - title: Provisioning Load Balancers and RDS
+              slug: terraform-aws-alb-and-rds
+            - title: Building Reusable AWS Infrastructure
+              slug: terraform-reusable-aws-infrastructure
+
+    - slug: ansible
+      title: 11. Ansible Configuration Management
+      icon: "fas fa-cogs"
+      summary: Automate server configuration, software installation, deployments, and repeatable operations.
+      modules:
+        - name: "Module 01 · Configuration Management"
+          items:
+            - title: Configuration Management Concepts
+              slug: configuration-management-concepts
+            - title: Ansible Introduction and Architecture
+              slug: ansible-introduction-and-architecture
+            - title: Agentless Automation and SSH
+              slug: ansible-agentless-and-ssh
+            - title: Installing Ansible
+              slug: installing-ansible
+        - name: "Module 02 · Inventory & Ad-Hoc"
+          items:
+            - title: Static and Dynamic Inventory
+              slug: ansible-static-and-dynamic-inventory
+            - title: Ansible Configuration Files
+              slug: ansible-configuration-files
+            - title: Ad-Hoc Commands
+              slug: ansible-ad-hoc-commands
+            - title: Ansible Modules and Facts
+              slug: ansible-modules-and-facts
+            - title: YAML Fundamentals for Ansible
+              slug: yaml-for-ansible
+        - name: "Module 03 · Playbooks"
+          items:
+            - title: Playbook Structure and Tasks
+              slug: ansible-playbook-structure
+            - title: Variables, Conditions & Loops
+              slug: ansible-variables-conditions-loops
+            - title: Handlers, Templates & Jinja2
+              slug: ansible-handlers-templates-jinja
+            - title: Tags, Error Handling & Debugging
+              slug: ansible-tags-errors-debugging
+        - name: "Module 04 · Advanced Ansible"
+          items:
+            - title: Roles and Reusable Automation
+              slug: ansible-roles
+            - title: Ansible Galaxy and Collections
+              slug: ansible-galaxy-and-collections
+            - title: Ansible Vault and Secrets
+              slug: ansible-vault
+            - title: Provisioning and Configuring Servers
+              slug: ansible-server-provisioning
+            - title: Automated Application Deployment
+              slug: ansible-application-deployment
+
+    - slug: kubernetes
+      title: 12. Kubernetes & Container Orchestration
+      icon: "fas fa-dharmachakra"
+      summary: Kubernetes architecture, workloads, networking, storage, scaling, Helm, administration, and EKS.
+      modules:
+        - name: "Module 01 · Kubernetes Fundamentals"
+          items:
+            - title: Container Orchestration Explained
+              slug: container-orchestration
+            - title: Kubernetes Architecture
+              slug: kubernetes-architecture
+            - title: Control Plane Components
+              slug: kubernetes-control-plane
+            - title: Worker Node Components
+              slug: kubernetes-worker-nodes
+            - title: etcd, API Server, Scheduler & Controllers
+              slug: kubernetes-core-components
+        - name: "Module 02 · Workloads"
+          items:
+            - title: Pods and Multi-Container Pods
+              slug: kubernetes-pods
+            - title: ReplicaSets and Deployments
+              slug: kubernetes-replicasets-and-deployments
+            - title: Rolling Updates and Rollbacks
+              slug: kubernetes-rolling-updates-and-rollbacks
+            - title: DaemonSets and StatefulSets
+              slug: kubernetes-daemonsets-and-statefulsets
+            - title: Jobs and CronJobs
+              slug: kubernetes-jobs-and-cronjobs
+        - name: "Module 03 · Networking"
+          items:
+            - title: Kubernetes Networking Model
+              slug: kubernetes-networking-model
+            - title: ClusterIP, NodePort & LoadBalancer Services
+              slug: kubernetes-services
+            - title: CoreDNS and Service Discovery
+              slug: kubernetes-coredns
+            - title: Ingress and Ingress Controllers
+              slug: kubernetes-ingress
+            - title: Network Policies
+              slug: kubernetes-network-policies
+        - name: "Module 04 · Configuration & Security"
+          items:
+            - title: ConfigMaps and Secrets
+              slug: kubernetes-configmaps-and-secrets
+            - title: Namespaces, Labels & Selectors
+              slug: kubernetes-namespaces-labels-selectors
+            - title: Resource Requests and Limits
+              slug: kubernetes-resource-requests-limits
+            - title: RBAC and Service Accounts
+              slug: kubernetes-rbac-and-service-accounts
+        - name: "Module 05 · Storage & Health"
+          items:
+            - title: Volumes and Persistent Volumes
+              slug: kubernetes-volumes-and-pv
+            - title: Persistent Volume Claims and Storage Classes
+              slug: kubernetes-pvc-and-storage-classes
+            - title: Liveness, Readiness & Startup Probes
+              slug: kubernetes-probes
+            - title: HPA, VPA & Cluster Autoscaler
+              slug: kubernetes-autoscaling
+        - name: "Module 06 · Helm & Administration"
+          items:
+            - title: Helm Fundamentals and Charts
+              slug: helm-fundamentals-and-charts
+            - title: Values, Templates & Releases
+              slug: helm-values-templates-releases
+            - title: kubectl Commands and YAML Manifests
+              slug: kubectl-and-yaml-manifests
+            - title: Minikube, Kind & kubeadm
+              slug: kubernetes-local-and-cluster-setup
+            - title: Cluster, Pod & Node Troubleshooting
+              slug: kubernetes-troubleshooting
+        - name: "Module 07 · Managed Kubernetes"
+          items:
+            - title: Amazon EKS Architecture
+              slug: amazon-eks-architecture
+            - title: EKS Node Groups and Networking
+              slug: eks-node-groups-and-networking
+            - title: EKS IAM Integration and Deployment
+              slug: eks-iam-and-deployment
+            - title: EKS Monitoring and Security
+              slug: eks-monitoring-and-security
+
+    - slug: monitoring-logging
+      title: 13. Monitoring, Logging & Observability
+      icon: "fas fa-chart-line"
+      summary: Monitor infrastructure and applications using metrics, logs, traces, dashboards, and alerts.
+      modules:
+        - name: "Module 01 · Observability Fundamentals"
+          items:
+            - title: Monitoring vs Observability
+              slug: monitoring-vs-observability
+            - title: Metrics, Logs & Traces
+              slug: metrics-logs-and-traces
+            - title: Infrastructure and Application Monitoring
+              slug: infrastructure-and-application-monitoring
+            - title: Alerting and Incident Signals
+              slug: alerting-and-incident-signals
+        - name: "Module 02 · Prometheus"
+          items:
+            - title: Prometheus Architecture and Installation
+              slug: prometheus-architecture-and-installation
+            - title: Prometheus Configuration and Targets
+              slug: prometheus-configuration-and-targets
+            - title: Node Exporter and Metrics Collection
+              slug: node-exporter-and-metrics
+            - title: PromQL Fundamentals
+              slug: promql-fundamentals
+            - title: Recording and Alerting Rules
+              slug: prometheus-recording-and-alerting-rules
+        - name: "Module 03 · Grafana"
+          items:
+            - title: Grafana Installation and Data Sources
+              slug: grafana-installation-and-data-sources
+            - title: Dashboards, Panels & Variables
+              slug: grafana-dashboards-panels-variables
+            - title: Prometheus Integration
+              slug: grafana-prometheus-integration
+            - title: Grafana Alerting and Notifications
+              slug: grafana-alerting-and-notifications
+        - name: "Module 04 · Logging"
+          items:
+            - title: Centralized Logging Concepts
+              slug: centralized-logging-concepts
+            - title: ELK Stack Fundamentals
+              slug: elk-stack-fundamentals
+            - title: Loki and Promtail Fundamentals
+              slug: loki-and-promtail
+            - title: Log Collection, Search & Retention
+              slug: log-collection-search-retention
+        - name: "Module 05 · Tracing & Alerting"
+          items:
+            - title: Distributed Tracing Fundamentals
+              slug: distributed-tracing
+            - title: OpenTelemetry Introduction
+              slug: opentelemetry-introduction
+            - title: Alertmanager Configuration
+              slug: prometheus-alertmanager
+            - title: Building an Observability Stack
+              slug: end-to-end-observability-stack
+
+    - slug: security-devsecops
+      title: 14. Security & DevSecOps
+      icon: "fas fa-shield-alt"
+      summary: Secure Linux, cloud, containers, code, dependencies, secrets, and CI/CD pipelines.
+      modules:
+        - name: "Module 01 · Security Fundamentals"
+          items:
+            - title: Security Principles and Shared Responsibility
+              slug: security-principles
+            - title: Least Privilege and Defense in Depth
+              slug: least-privilege-and-defense-in-depth
+            - title: Linux Server Hardening
+              slug: linux-server-hardening
+            - title: SSH Hardening and Firewall Rules
+              slug: ssh-hardening-and-firewall
+        - name: "Module 02 · Identity & Secrets"
+          items:
+            - title: IAM Security Best Practices
+              slug: iam-security-best-practices
+            - title: Secrets Management and Environment Files
+              slug: secrets-management-and-env-hygiene
+            - title: AWS Secrets Manager and Parameter Store
+              slug: aws-secrets-manager-and-parameter-store
+            - title: Credential Rotation and Access Auditing
+              slug: credential-rotation-and-auditing
+        - name: "Module 03 · Container & Kubernetes Security"
+          items:
+            - title: Docker Image and Container Security
+              slug: docker-image-and-container-security
+            - title: Image Scanning with Trivy
+              slug: trivy-image-scanning
+            - title: Kubernetes RBAC and Network Policies
+              slug: kubernetes-rbac-network-policies
+            - title: Kubernetes Secrets and Pod Security
+              slug: kubernetes-secrets-and-pod-security
+        - name: "Module 04 · DevSecOps Pipeline"
+          items:
+            - title: DevSecOps Lifecycle
+              slug: devsecops-lifecycle
+            - title: Static Application Security Testing (SAST)
+              slug: sast
+            - title: Software Composition Analysis (SCA)
+              slug: software-composition-analysis
+            - title: Dependency and Vulnerability Scanning
+              slug: dependency-and-vulnerability-scanning
+            - title: Pipeline Security and Compliance Basics
+              slug: pipeline-security-and-compliance
+
+    - slug: devops-projects
+      title: 15. Real-World DevOps Projects
+      icon: "fas fa-rocket"
+      summary: Build practical end-to-end projects covering Linux, deployment, containers, CI/CD, cloud, and Kubernetes.
+      modules:
+        - name: "Module 01 · Linux & Networking Labs"
+          items:
+            - title: Build and Secure an Ubuntu Linux Server
+              slug: ubuntu-server-setup-and-hardening
+            - title: Configure SSH Access Between Machines
+              slug: ssh-lab-between-machines
+            - title: Configure Static IP, DNS & Firewall
+              slug: linux-networking-lab
+            - title: Automate Backups and Server Health Checks
+              slug: linux-automation-lab
+        - name: "Module 02 · Web Server & Deployment Labs"
+          items:
+            - title: Host Multiple Applications with Nginx Reverse Proxy
+              slug: nginx-multiple-applications-lab
+            - title: Configure Domain and Free HTTPS
+              slug: domain-and-https-deployment-lab
+            - title: Deploy a Laravel or PHP Application on Linux
+              slug: php-laravel-linux-deployment
+        - name: "Module 03 · Docker Projects"
+          items:
+            - title: Dockerize a PHP/Laravel Application
+              slug: dockerize-laravel-application
+            - title: Run Laravel, WebSockets & MySQL with Compose
+              slug: docker-compose-laravel-websockets-mysql
+            - title: Deploy Multiple Containers Behind Traefik
+              slug: multi-container-traefik-deployment
+        - name: "Module 04 · CI/CD Projects"
+          items:
+            - title: GitHub Actions CI/CD for a Docker Application
+              slug: github-actions-docker-cicd-project
+            - title: Jenkins Pipeline for Build, Test & Deploy
+              slug: jenkins-ci-cd-project
+            - title: Automated Deployment with Rollback
+              slug: automated-deployment-and-rollback
+        - name: "Module 05 · AWS & Terraform Projects"
+          items:
+            - title: Deploy a Dockerized Portfolio and Blog on AWS
+              slug: dockerized-portfolio-on-aws
+            - title: Provision AWS VPC and EC2 Using Terraform
+              slug: terraform-aws-infrastructure-project
+            - title: Deploy an Application with ALB, Auto Scaling & RDS
+              slug: aws-scalable-application-project
+        - name: "Module 06 · Kubernetes & Monitoring Projects"
+          items:
+            - title: Deploy an Application to Kubernetes
+              slug: kubernetes-application-deployment-project
+            - title: Deploy Laravel with Kubernetes and Helm
+              slug: laravel-kubernetes-helm-project
+            - title: Monitor Servers and Containers with Prometheus & Grafana
+              slug: prometheus-grafana-monitoring-project
+            - title: Centralized Logging with Loki
+              slug: centralized-logging-loki-project
+        - name: "Module 07 · Capstone Projects"
+          items:
+            - title: End-to-End DevOps CI/CD Platform
+              slug: end-to-end-devops-platform
+            - title: Infrastructure as Code and Configuration Automation
+              slug: terraform-ansible-automation-project
+            - title: Secure, Observable Cloud-Native Deployment
+              slug: secure-observable-cloud-native-project
+
+    - slug: sre-advanced-devops
+      title: 16. Advanced DevOps & Site Reliability Engineering
+      icon: "fas fa-gauge-high"
+      summary: Reliability engineering, high availability, resilience, incident response, performance, and operational excellence.
+      modules:
+        - name: "Module 01 · SRE Fundamentals"
+          items:
+            - title: What is Site Reliability Engineering?
+              slug: what-is-sre
+            - title: DevOps vs SRE
+              slug: devops-vs-sre
+            - title: Service Level Indicators, Objectives & Agreements
+              slug: sli-slo-sla
+            - title: Error Budgets and Reliability Targets
+              slug: error-budgets-and-reliability
+        - name: "Module 02 · Reliability & Availability"
+          items:
+            - title: High Availability Architecture
+              slug: high-availability-architecture
+            - title: Fault Tolerance and Resilience
+              slug: fault-tolerance-and-resilience
+            - title: Load Balancing and Horizontal Scaling
+              slug: load-balancing-and-horizontal-scaling
+            - title: Disaster Recovery Planning
+              slug: disaster-recovery-planning
+            - title: Backup, Restore & Business Continuity
+              slug: backup-restore-and-business-continuity
+        - name: "Module 03 · Performance & Capacity"
+          items:
+            - title: Application Performance Fundamentals
+              slug: application-performance-fundamentals
+            - title: Capacity Planning and Resource Sizing
+              slug: capacity-planning
+            - title: Caching and Performance Optimization
+              slug: caching-and-performance-optimization
+            - title: Stress, Load & Performance Testing
+              slug: load-and-performance-testing
+        - name: "Module 04 · Incident Management"
+          items:
+            - title: Incident Response Lifecycle
+              slug: incident-response-lifecycle
+            - title: Troubleshooting and Root Cause Analysis
+              slug: root-cause-analysis
+            - title: Postmortems and Blameless Reviews
+              slug: blameless-postmortems
+            - title: On-Call and Escalation Practices
+              slug: on-call-and-escalation
+        - name: "Module 05 · Advanced Operations"
+          items:
+            - title: Deployment Strategies and Progressive Delivery
+              slug: progressive-delivery
+            - title: Chaos Engineering Fundamentals
+              slug: chaos-engineering
+            - title: Operational Readiness and Runbooks
+              slug: operational-readiness-and-runbooks
+            - title: FinOps and Cloud Cost Optimization
+              slug: finops-and-cloud-cost-optimization
