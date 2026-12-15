@@ -21,23 +21,23 @@ layout: default
     <h1 class="dynamic-title mt-1">{{ track.title }}</h1>
     <p class="mb-4" style="color: var(--text-muted-color);">{{ track.summary }}</p>
 
-    <div class="row row-cols-1 row-cols-md-2 g-3">
+    <div class="row row-cols-1 row-cols-md-2 g-4">
       {% for sub in track.subtopics %}
         <div class="col">
           <a href="{{ '/topics/' | append: track.slug | append: '/' | append: sub.slug | append: '/' | relative_url }}" class="card-wrapper card h-100 text-decoration-none">
-            <div class="card-body d-flex flex-column justify-content-between p-3">
+            <div class="card-body d-flex flex-column justify-content-between p-4">
               <div>
-                <div class="d-flex align-items-center justify-content-between mb-2">
-                  <span class="small fw-semibold" style="color: var(--link-color);">{{ track.title }}</span>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="badge rounded-pill px-2 py-1" style="background: var(--card-header-bg); color: var(--link-color); border: 1px solid var(--main-border-color);">{{ track.title }}</span>
                   <i class="{{ sub.icon }} fa-lg" style="color: var(--text-muted-color);"></i>
                 </div>
-                <h2 class="card-title h5 my-1">{{ sub.title }}</h2>
-                <p class="card-text content small mb-3" style="color: var(--text-muted-color);">{{ sub.summary }}</p>
+                <h2 class="card-title h5 fw-semibold mb-2">{{ sub.title }}</h2>
+                <p class="card-text content small mb-4" style="color: var(--text-muted-color); line-height: 1.55;">{{ sub.summary }}</p>
               </div>
 
-              <div class="post-meta d-flex align-items-center justify-content-between small pt-2" style="border-top: 1px solid var(--main-border-color);">
+              <div class="post-meta d-flex align-items-center justify-content-between small pt-3 mt-auto" style="border-top: 1px solid var(--main-border-color);">
                 <span>{{ sub.items.size }} Topics</span>
-                <span>Open →</span>
+                <span class="fw-medium" style="color: var(--link-color);">Open →</span>
               </div>
             </div>
           </a>

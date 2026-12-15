@@ -1,0 +1,41 @@
+<!-- Right-side panel: shows Topics when no blog posts exist, or Recently Updated posts -->
+
+{% assign MAX_SIZE = 5 %}
+
+{% if site.posts.size > 0 %}
+  {% assign all_list = '' | split: '' %}
+  {% for post in site.posts %}
+    {% assign datetime = post.last_modified_at | default: post.date %}
+    {% capture elem %}{{ datetime | date: '%Y%m%d%H%M%S' }}::{{ forloop.index0 }}{% endcapture %}
+    {% assign all_list = all_list | push: elem %}
+  {% endfor %}
+  {% assign all_list = all_list | sort | reverse %}
+
+  <section id="access-lastmod">
+    <h2 class="panel-heading">{{- site.data.locales[lang].panel.lastmod | default: 'Recently Updated' -}}</h2>
+    <ul class="content list-unstyled ps-0 pb-1 ms-1 mt-2">
+      {% for item in all_list limit: MAX_SIZE %}
+        {% assign index = item | split: '::' | last | plus: 0 %}
+        {% assign post = site.posts[index] %}
+        <li class="text-truncate lh-lg">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% else %}
+  {% for track in site.data.tracks %}
+    <section id="access-topics">
+      <h2 class="panel-heading">{{ track.title }}</h2>
+      <ul class="content list-unstyled ps-0 pb-1 ms-1 mt-2">
+        {% for sub in track.subtopics %}
+          <li class="text-truncate lh-lg">
+            <a href="{{ '/topics/' | append: track.slug | append: '/' | append: sub.slug | append: '/' | relative_url }}">
+              {{ sub.title }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+{% endif %}
