@@ -29,9 +29,9 @@ layout: default
         {% for mod in sub.modules %}
           <div class="col mb-3">
             <div class="card-wrapper card h-100" style="overflow: hidden;">
-              <div class="px-3 py-2 fw-semibold d-flex align-items-center justify-content-between" style="background: var(--card-header-bg); border-bottom: 1px solid var(--main-border-color); color: var(--heading-color);">
-                <span class="small pe-2">{{ mod.name }}</span>
-                <span class="badge rounded-pill flex-shrink-0 small fw-normal" style="background: var(--main-bg); color: var(--text-muted-color); border: 1px solid var(--main-border-color);">{{ mod.items.size }}</span>
+              <div class="px-4 py-3 fw-semibold d-flex align-items-center justify-content-between gap-3" style="background: var(--card-header-bg); border-bottom: 1px solid var(--main-border-color); color: var(--heading-color);">
+                <span class="small">{{ mod.name }}</span>
+                <span class="badge rounded-pill flex-shrink-0 small fw-normal px-2 py-1" style="background: var(--main-bg); color: var(--text-muted-color); border: 1px solid var(--main-border-color);">{{ mod.items.size }}</span>
               </div>
 
               <div>
@@ -47,7 +47,7 @@ layout: default
                   {% if matched_post %}
                     <a
                       href="{{ matched_post.url | relative_url }}"
-                      class="d-flex align-items-center justify-content-between px-3 py-2 text-decoration-none small"
+                      class="d-flex align-items-center justify-content-between gap-2 px-4 py-2 text-decoration-none small"
                       style="color: var(--text-color);{% unless forloop.last %} border-bottom: 1px solid var(--main-border-color);{% endunless %}"
                     >
                       <span>
@@ -58,7 +58,7 @@ layout: default
                     </a>
                   {% else %}
                     <div
-                      class="d-flex align-items-center justify-content-between px-3 py-2 small"
+                      class="d-flex align-items-center justify-content-between gap-2 px-4 py-2 small"
                       style="color: var(--text-muted-color);{% unless forloop.last %} border-bottom: 1px solid var(--main-border-color);{% endunless %}"
                     >
                       <span>
