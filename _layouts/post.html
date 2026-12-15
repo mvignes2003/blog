@@ -1,0 +1,95 @@
+---
+layout: default
+refactor: true
+panel_includes:
+  - toc
+tail_includes:
+  - related-posts
+  - post-nav
+script_includes:
+  - comment
+---
+
+{% include lang.html %}
+
+{% assign back_url = nil %}
+{% assign back_title = nil %}
+{% for track in site.data.tracks %}
+  {% for sub in track.subtopics %}
+    {% for mod in sub.modules %}
+      {% for item in mod.items %}
+        {% if item.slug == page.slug %}
+          {% assign back_url = '/topics/' | append: track.slug | append: '/' | append: sub.slug | append: '/' %}
+          {% assign back_title = sub.title %}
+          {% break %}
+        {% endif %}
+      {% endfor %}
+      {% if back_url %}{% break %}{% endif %}
+    {% endfor %}
+    {% if back_url %}{% break %}{% endif %}
+  {% endfor %}
+  {% if back_url %}{% break %}{% endif %}
+{% endfor %}
+
+<article class="px-1" data-toc="{{ enable_toc }}">
+  {% if back_url %}
+    <div class="mb-3">
+      <a href="{{ back_url | relative_url }}" class="text-decoration-none small">
+        ← Back to {{ back_title }}
+      </a>
+    </div>
+  {% endif %}
+
+  <header>
+    <h1 data-toc-skip>{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="post-desc fw-light mb-4">{{ page.description }}</p>
+    {% endif %}
+  </header>
+
+  <div class="content">
+    {{ content }}
+  </div>
+
+  <div class="post-tail-wrapper text-muted">
+    <div class="post-meta mb-3 small">
+      <span>
+        {{ site.data.locales[lang].post.posted }}
+        {% include datetime.html date=page.date tooltip=true lang=lang %}
+      </span>
+      <span class="mx-2">·</span>
+      <span>
+        {% if page.author %}
+          {% assign authors = page.author %}
+        {% elsif page.authors %}
+          {% assign authors = page.authors %}
+        {% else %}
+          {% assign authors = site.social.name %}
+        {% endif %}
+        {{ site.data.locales[lang].post.written_by }}
+        <em>{{ authors }}</em>
+      </span>
+    </div>
+
+    {% if page.categories.size > 0 %}
+      <div class="post-meta mb-3">
+        <i class="far fa-folder-open fa-fw me-1"></i>
+        {% for category in page.categories %}
+          <a href="{{ site.baseurl }}/categories/{{ category | slugify | url_encode }}/">{{ category }}</a>
+          {%- unless forloop.last -%}, {% endunless -%}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if page.tags.size > 0 %}
+      <div class="post-tags">
+        <i class="fa fa-tags fa-fw me-1"></i>
+        {% for tag in page.tags %}
+          <a href="{{ site.baseurl }}/tags/{{ tag | slugify | url_encode }}/" class="post-tag no-text-decoration">
+            {{- tag -}}
+          </a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</article>
