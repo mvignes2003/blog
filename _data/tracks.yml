@@ -101,6 +101,8 @@
               slug: suid-sgid-sticky-bit
             - title: Root, sudo & sudoers
               slug: root-sudo-and-sudoers
+            - title: Password Management & Recovery
+              slug: password-management-and-recovery
         - name: "Module 05 · Packages, Processes & Services"
           items:
             - title: APT and dpkg Package Management
