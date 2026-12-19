@@ -1,0 +1,14 @@
+---
+---
+
+@use 'sass:meta';
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+{% if jekyll.environment == 'production' %}
+@import url("{{ site.data.origin.cors.bootstrap.css }}");
+{% endif %}
+
+// Keep Bootstrap ahead of the theme, matching development's stylesheet order.
+@include meta.load-css('main');
